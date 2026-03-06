@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Grid+Single:wght@100..900&family=Bungee&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <button class="option"><img src="imagenes/menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png" alt=""></button>
+        <div class="container_options">
+            <div class="menu">
+                <button class="option_menu" id="promedio">promedio</button>
+                <button class="option_menu" id="calculadora">calculadora</button>
+                <button class="option_menu" id="validar">Contraseña</button>
+            </div>
+        </div>
+        <div class="container_content">
+            <div class="content">
+                <div class="bienvenida"><h1>Bienvenido a mis proyectos</h1></div>
+                <div class="container_average" id="average">
+                    <h2>cambia los datos</h2>
+                    <div class="average">
+                        <div class="data_section">
+                            <div class="text --materias">trimestre</div>
+                            <div class="text --materias">matematicas</div>
+                            <div class="text --materias">fisica</div>
+                            <div class="text --materias">programacion</div>
+                            <div class="text --materias">ingles</div>
+                            <div class="text">1er trimestre</div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="1ertrimat"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="1ertrifis"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="1ertripro"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="1ertriin"></div>
+                            <div class="text">2do trimestre</div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="2dotrimat"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="2dotrifis"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="2dotripro"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="2dotriin"></div>
+                            <div class="text">3er trimestre</div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="3ertrimat"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="3ertrifis"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="3ertripro"></div>
+                            <div class="text"><input type="number" value="7" min="0" max="10" class="datos" id="3ertriin"></div>
+                        </div>
+                        <button id="calculador">promedio</button>
+                        <b class="title_result">resultado del promedio de notas</b>
+                        <div class="section_result">
+                            <div class="result">Matematicas</div>
+                            <div class="result">Fisica</div>
+                            <div class="result">Programacion</div>
+                            <div class="result">Ingles</div>
+                            <div class="result" id="result_mat">result</div>
+                            <div class="result" id="result_fisi">result</div>
+                            <div class="result" id="result_pro">result</div>
+                            <div class="result" id="result_in">result</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container_calculator" id="calculator">
+                    <div class="calculator">
+                        <div class="container_pant-num">
+                            <div class="container_pantalla">
+                                <input type="text" class="pantalla">
+                            </div>
+                            <div class="container_numbers">
+                                <button class="numeros" >1</button>
+                                <button class="numeros" >2</button>
+                                <button class="numeros" >3</button>
+                                <button class="numeros" >4</button>
+                                <button class="numeros" >5</button>
+                                <button class="numeros" >6</button>
+                                <button class="numeros" >7</button>
+                                <button class="numeros" >8</button>
+                                <button class="numeros" >9</button>
+                                <button class="numeros" >0</button>
+                                <button class="numeros" id="igual">=</button>
+                            </div>
+                        </div>
+                            <div class="container_operations">
+                                <button class="operations" id="delete" title="borra todo">X</button>
+                                <button class="operations" id="suma">+</button>
+                                <button class="operations" id="resta">-</button>
+                                <button class="operations" id="multiplicacion">*</button>
+                                <button class="operations" id="division">/</button>
+                            </div>
+                    </div>
+                </div>
+                <div class="validate_pasword">
+                    <h2>Verificasion de contraseña segura</h2>
+                    <div class="container_validate">
+                        <div class="content_validate">
+                            <input type="text" class="input">
+                        </div>
+                        <div class="validate_content">
+                            <button class="validate">validar</button>
+                        </div>
+                        <div class="msg">
+                            <div class="msg_valido">
+                                <h3>Grasias por probar validar contraseña <span>TU CONTRASEÑA ES SEGURA</span></h3>
+                            </div>
+                            <div class="msg_invalido">
+                                <h3>Prueva otra contraseña <span>TU CONTRASEÑA NO ES SEGURA</span> usa mas caracteres especiales</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
